@@ -1,6 +1,5 @@
 # MyAnimeList Explorer
 
-***
 
 ## Description
 
