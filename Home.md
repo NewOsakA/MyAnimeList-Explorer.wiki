@@ -8,5 +8,8 @@
 ## Installation
 * [How to run](https://github.com/NewOsakA/MyAnimeList-Explorer/wiki/Installation)
 
+## UML and Sequence Diagram
+* [Diagrams](https://github.com/NewOsakA/MyAnimeList-Explorer/wiki/UML-and-Sequence-Diagram)
+
 ## Weekly Plan
 * [Weekly Plan](https://github.com/NewOsakA/MyAnimeList-Explorer/wiki/Weekly-Plan)
